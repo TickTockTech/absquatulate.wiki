@@ -1,0 +1,1 @@
+The current provider data is stored as a JavaScript object in the file provider_data.js.
