@@ -1,0 +1,1 @@
+It would be useful to have a page which took the provider_data.js file and allowed the user to select API call volumes, Monthly active users, etc... and see the end price of the services for each provider.
